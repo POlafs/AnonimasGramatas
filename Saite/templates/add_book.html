@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Pievieno grāmatu</h2>
+<!--step = "1" jakas Uvi ļauj skaitlim but tikai veselam-->
+<form method="POST" id="bookForm" onsubmit="return validatePassword()">
+    <input type="text" name="title" placeholder="Grāmatas nosaukums" required><br>
+    <input type="text" name="author" placeholder="Autors" required><br>
+    <input type="text" name="isbn" placeholder="ISBN numurs no OpenLibrary (piem. 9780141036977)"><br> <input type="number" name="year" placeholder="Izdošanas gads" step="1"><br>
+    <input type="number" name="rating" placeholder="Vērtējums 1-10" min="1" max="10" step="1"><br>
+    <textarea name="review" placeholder="Raksti šeit viedokli..." rows="5"></textarea><br>
+    <br>
+    <input type="password" id="psw" name="password" placeholder="Parole..."><br>
+    <button type="submit">Saglabāt grāmatu</button>
+</form>
+
+<script>
+function validatePassword() {
+    //visvienkarsak ir pataisno caur javascript man liekas
+    password = document.getElementById('psw').value;
+    cPassword = "Parole123";
+
+    if (password !== cPassword) {
+        alert("Nepareizā parole! Mēģināt vēlreiz!");
+        return false;
+    }
+    return true; 
+}
+</script>
+{% endblock %}

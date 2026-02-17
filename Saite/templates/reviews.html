@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="container">
+    <h2>Atsauces</h2>
+    {% for book in books %}
+        <div class="review-card" style="margin-bottom: 20px;">
+            <img src="{{ book.image_url }}" 
+                 alt="Cover" 
+                 style="width:120px; float:left; margin-right:20px;">
+            
+            <div class="review-content">
+                <h3>{{ book.title }} {% if book.year %}({{ book.year }}){% endif %}</h3>
+                <p>
+                    <strong>Autors:</strong> {{ book.author }} | 
+                    <strong>Vērtējums</strong> ⭐ {{ book.rating }}/10
+                </p>
+                
+                <p style="font-size: 15px; color: #888; margin-bottom: 10px;">
+                    <em>Grāmatas pievienošanas laiks: {{ book.date_added.strftime('%b %d, %Y at %H:%M') }}</em>
+                </p>
+
+                <p>{{ book.review }}</p>
+            </div>
+            <div style="clear:both;"></div> <!--uvi nenem sito rindinu nost ta liek bildes kolonnaa-->
+        </div>
+        <hr style="border: 0; border-top: 1px solid #eee; margin: 20px 0;">
+    {% endfor %}
+</div>
+{% endblock %}

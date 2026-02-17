@@ -1,0 +1,181 @@
+/*Fonta iestatījumi*/
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/*Body*/
+body {
+    background-color: #f4f7f9;
+    padding: 20px;
+    color: #2d2d2d;
+}
+
+/*Dekoratīvajam taisnstūrim augšā*/
+nav {
+    background-color: #3fd1c5;
+    padding: 15px 25px;
+    width: 100%;
+    margin-bottom: 30px;
+    border-radius: 12px;
+}
+
+/*Logotips*/
+.nav_image {
+    width: 250px;
+    height: auto;
+}
+
+/*Teksta ievades lauciņi*/
+input, textarea { 
+    width: 100%; 
+    padding: 12px; 
+    margin-bottom: 15px; 
+    border: 1px solid #dcdcdc; 
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+/*Review Card*/
+.review-card {
+    padding: 20px;
+    margin-bottom: 20px;
+    background: #ffffff;
+    border-left: 6px solid #0f766e;
+    border-radius: 12px;
+    transition: 0.25s ease;
+}
+/*Izskatāš labi, bet nevajag, jo dod ilūziju, ka var uzspiest uz kastes
+.review-card:hover {
+    transform: translateY(-4px); 
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08); 
+}
+*/
+
+/*Vērtējumu sarakstam*/
+.ranking-row {
+    height: 45px;
+    border-bottom: 1px solid #ececec; /*laba krāsa līniju atdalīšanai*/
+    align-items: center;
+    font-weight: 500;
+    display: table-row; /*Neņem šitās 2 nost*/
+    height: auto; 
+}
+
+/*Izvēlnes kastes*/
+.menu-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.menu-cards a {
+    display: inline-block;
+    padding: 18px 25px;
+    background-color: #0f766e;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: 600;
+    transition: 0.25s ease;
+}
+
+.menu-cards a:hover { /*Šeit var lietot mainošo krāsu, jo šīs ir pogas*/
+    background-color: #0d5c56;
+    transform: translateY(-3px);
+}
+
+/*Saglabāt grāmatu poga*/
+button {
+    background-color: #ff6b6b;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 8px;
+    cursor: pointer; /*Pievienot visur, kur var nospiest?*/
+    font-weight: 600;
+    transition: 0.25s ease;
+}
+
+button:hover {
+    background-color: #e85a5a;
+}
+
+/*Lieto šito vienkāršai centrēšanai*/
+.center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/*Konteineris sarakstu elementiem*/
+.container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+
+/*Tabulas*/
+table {
+    width: 100%;
+    border-collapse: collapse; /*Bez šitā ir neglītas līnijas? Kapēc?*/
+    background: #ffffff;
+    border-radius: 12px;
+    table-layout: auto;
+}
+
+th {
+    background-color: #0f766e;
+    color: white;
+    padding: 15px;
+    text-align: left;
+    font-size: 14px;
+}
+
+
+.ranking-row td {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    vertical-align: middle; /*Šis vis centrēšanai, neņem nost*/
+    text-align: left;
+}
+
+/*Manuāli praktiski vajadzīgs, lai labi būtu izkārtots*/
+.col-rank { width: 10%; }
+.col-cover { width: 15%; }
+.col-title { width: 60%; }
+.col-rating { width: 15%; white-space: nowrap; }
+
+.ranking-row img {
+    max-width: 60px;
+    height: auto;
+    border-radius: 4px;
+}
+
+/*Index lapas centrēšana*/
+.index-h {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;   
+    padding: 40px 20px;
+}
+
+/*praktiski laba metode, kas strādā pie tikai index-h elementiem*/
+.index-h h1 {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.index-h p {
+    margin-bottom: 30px;
+    font-size: 20px;
+    color: #5f5f5f;
+}
+
+
+.index-h .menu-cards {
+    justify-content: center;
+    margin-bottom: 40px;
+}
